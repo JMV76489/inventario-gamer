@@ -5,7 +5,6 @@ import { mostrarCantidad } from "./mostrar-cantidad.js";
 import { mostrarInventario } from "./mostrar-inventario.js";
 import { ordenarInventario } from "./ordenar-inventario.js";
 import { reemplazarProducto } from "./reemplazar-producto.js";
-import { solicitarPrompt } from "./solicitar-prompt.js";
 
 const productos = ["Mouse", "Teclado", "Monitor", "Audifonos"];
 
